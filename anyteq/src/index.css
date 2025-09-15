@@ -1,0 +1,55 @@
+@import url(https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;800;900&display=swap);
+
+* {
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.body{
+  background-color: rgb(14, 11, 11)!important;
+}
+
+.heading{
+  font-size: clamp(1.875rem, 1.6898rem + 0.9259vw, 2.5rem);
+  color: rgb(246, 246, 246);
+  text-transform: capitalize;
+  font-weight: bold;
+}
+.sub{
+  font-size: clamp(1.25rem, 1.0648rem + 0.9259vw, 1.875rem);
+  color: black;
+  text-transform: capitalize;
+  font-weight:600;
+}
+.para{
+  font-size: clamp(0.9375rem, 0.7523rem + 0.9259vw, 1.5625rem);
+  color: rgb(255, 250, 250);
+  line-height: 1.5;
+  /* text-transform: capitalize; */
+  /* font-weight: bold; */
+}
+.primary{
+  background-color: #61006C;
+  padding: 12px 24px;
+  border-radius: 88px;
+  color: white;
+  border: none;
+  /* font-size: clamp(0.9375rem, 0.7523rem + 0.9259vw, 1.5625rem); */
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  :hover{
+    background-color: white;
+    color: #61006C;
+    border: 1px solid #61006C;
+  }
+}
+
+.back {
+  background: linear-gradient(to right, #B212A2, #AD00FF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
